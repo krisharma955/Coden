@@ -15,11 +15,11 @@ import java.io.InputStream;
 @Slf4j
 @Service
 @RequiredArgsConstructor
-public class MinioStorageService implements StorageService {
+public class CloudflareStorageService implements StorageService {
 
     private final MinioClient minioClient;
 
-    @Value("${minio.bucket}")
+    @Value("${cloudflare.bucket}")
     private String bucket;
 
     @PostConstruct

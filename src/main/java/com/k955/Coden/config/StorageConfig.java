@@ -10,16 +10,16 @@ import org.springframework.context.annotation.Configuration;
 @Configuration
 public class StorageConfig {
 
-    @Value("${minio.url}")
+    @Value("${cloudflare.url}")
     private String url;
 
-    @Value("${minio.access-key}")
+    @Value("${cloudflare.access-key}")
     private String accessKey;
 
-    @Value("${minio.secret-key}")
+    @Value("${cloudflare.secret-key}")
     private String secretKey;
 
-    @Value("${minio.region:us-east-1}")
+    @Value("${cloudflare.region:us-east-1}")
     private String region;
 
     @Bean
