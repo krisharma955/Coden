@@ -55,11 +55,11 @@ app:
     password: ${SUPER_ADMIN_PASSWORD}
 
 minio:
-  url: ${MINIO_URL}
-  access-key: ${MINIO_ACCESS_KEY}
-  secret-key: ${MINIO_SECRET_KEY}
-  bucket: ${MINIO_BUCKET}
-  region: ${MINIO_REGION}
+  url: ${CLOUDFLARE_URL}
+  access-key: ${CLOUDFLARE_ACCESS_KEY}
+  secret-key: ${CLOUDFLARE_SECRET_KEY}
+  bucket: ${CLOUDFLARE_BUCKET}
+  region: ${CLOUDFLARE_REGION}
 
 management:
   endpoints:
